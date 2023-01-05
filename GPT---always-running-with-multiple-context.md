@@ -40,7 +40,6 @@ To understand and process these contexts, you will need to recognize the differe
 
 For every run of the AI, the response context will be stripped of the JSON objects and the remaining text will be used as the "memory context" for the next run. The AI model will be called with the following data:
 
-Copy code
 {
   "memory": memory context JSON,
   "calls": [{API call JSON},{...}]
